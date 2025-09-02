@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Mi App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .updated {
+            background: #f8f9fa;
+            padding: 10px;
+            border-left: 4px solid #007bff;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Política de Privacidad</h1>
+    
+    <div class="updated">
+        <strong>Última actualización:</strong> Septiembre 2025
+    </div>
+
+    <h2>Información que Recopilamos</h2>
+    <p>Cuando usas el login de Google en nuestra aplicación, recopilamos únicamente:</p>
+    <ul>
+        <li>Tu dirección de email</li>
+        <li>Tu nombre público de Google</li>
+        <li>Tu foto de perfil de Google (si está disponible)</li>
+    </ul>
+
+    <h2>Cómo Usamos tu Información</h2>
+    <p>Usamos esta información exclusivamente para:</p>
+    <ul>
+        <li>Identificarte en nuestra aplicación</li>
+        <li>Personalizar tu experiencia</li>
+        <li>Comunicarnos contigo sobre el servicio</li>
+    </ul>
+
+    <h2>Compartir Información</h2>
+    <p><strong>NO compartimos tu información personal con terceros.</strong> Tu información permanece privada y segura.</p>
+
+    <h2>Almacenamiento de Datos</h2>
+    <p>Tus datos se almacenan de forma segura y solo conservamos la información necesaria para el funcionamiento de la aplicación.</p>
+
+    <h2>Tus Derechos</h2>
+    <p>Puedes:</p>
+    <ul>
+        <li>Acceder a tu información personal</li>
+        <li>Solicitar la corrección de datos incorrectos</li>
+        <li>Solicitar la eliminación de tu cuenta y datos</li>
+        <li>Revocar el acceso a Google en cualquier momento</li>
+    </ul>
+
+    <h2>Seguridad</h2>
+    <p>Implementamos medidas de seguridad técnicas y organizacionales apropiadas para proteger tu información personal.</p>
+
+    <h2>Cambios a esta Política</h2>
+    <p>Podemos actualizar esta política ocasionalmente. Te notificaremos de cambios importantes.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tienes preguntas sobre esta política de privacidad, contáctanos en:</p>
+    <p><strong>Email:</strong> tu-email@gmail.com</p>
+    <p><strong>Desarrollador:</strong> Tu Nombre</p>
+
+    <hr style="margin-top: 40px;">
+    <p style="text-align: center; color: #666; font-size: 14px;">
+        Esta política cumple con los requisitos de Google OAuth 2.0
+    </p>
+</body>
+</html>
